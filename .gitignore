@@ -1,0 +1,4 @@
+# Written by Herdr into each installed mod folder; not part of the mod.
+gpui-kit.d.ts
+jsconfig.json
+node_modules/
